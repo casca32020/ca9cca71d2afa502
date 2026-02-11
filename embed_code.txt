@@ -1,0 +1,10 @@
+Video URL:
+https://casca32020.github.io/player/?list=https://raw.githubusercontent.com/casca32020/ca9cca71d2afa502/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://casca32020.github.io/player/?list=https://raw.githubusercontent.com/casca32020/ca9cca71d2afa502/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English [SDH]): https://user-images.lasyhost.tech/subtitles/d4cd62a13dcf33ae5ced9fc418ef631f.ass
+  - jpn (日本語): https://user-images.lasyhost.tech/subtitles/d8e13e5b0a9702cb2f4fc096ede000b7.ass
+  - jpn (日本語 [Forced]): https://user-images.lasyhost.tech/subtitles/5a8c11bf23ad4cac821e2c95dd3da993.ass

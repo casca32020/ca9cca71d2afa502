@@ -1,0 +1,26 @@
+# Subtitles for [Toonworld4all] Castlevania Nocturne S01E02 1080p HEVC 10bit NF WEB-DL [Hindi-Eng] DD5.1 ESub
+
+Language: eng
+Title: English [SDH]
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/d4cd62a13dcf33ae5ced9fc418ef631f.ass
+Filename: f2d589fb68c2e2ad_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: jpn
+Title: 日本語
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/d8e13e5b0a9702cb2f4fc096ede000b7.ass
+Filename: 37db5fac11ff0bf9_jpn_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: jpn
+Title: 日本語 [Forced]
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/5a8c11bf23ad4cac821e2c95dd3da993.ass
+Filename: 229171bce3ef6733_jpn_2.ass
+
+--------------------------------------------------------------------------------
+
